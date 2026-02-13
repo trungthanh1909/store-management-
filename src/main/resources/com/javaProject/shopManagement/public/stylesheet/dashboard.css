@@ -1,0 +1,163 @@
+.primary-background{
+    -fx-background-color: #FFF;
+    -fx-background-radius: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0.2, 0, 2);
+}
+.mfx-button {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-border-color: transparent;
+    -fx-border-width: 2px;
+    -fx-transition: all 0.3s ease;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0.3, 0, 0);
+    -fx-cursor: hand;
+}
+.mfx-button:hover {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0.5, 0, 0);
+}
+.mfx-button:pressed {
+    -fx-background-color: #e74c3c;
+    -fx-rotate: 5;
+}
+.mfx-text-field .floating-text {
+    -fx-background-color: #fff;
+    -fx-font-size: 18px;
+    -fx-font-family: "Lato";
+}
+.mfx-text-field {
+    -fx-border-color: #964EC2;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5px;
+    -fx-font-family: "Lato";
+    -fx-font-weight: bold;
+    -fx-text-fill: black;
+    -fx-font-size: 12;
+}
+.mfx-text-field .text-field{
+    -fx-background-color: transparent;
+}
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0.2, 0, 2);
+}
+.list-cell {
+    -fx-background-color: #ffffff;
+    -fx-padding: 10px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-background-insets: 0 5 7 5;
+    -fx-pref-height: 100px;
+    -fx-alignment: center;
+}
+.list-cell:hover {
+    -fx-background-color: #f3f3f3;
+}
+.list-view:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+#dailyRevenueListView{
+    -fx-background-color: #f9f9f9;
+    -fx-border-color: transparent;
+    -fx-border-width: 0px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-opacity: 0.8;
+}
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-opacity: 0.8;
+}
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: linear-gradient(to bottom, #b0b3b0, #858383);
+    -fx-background-radius: 10px;
+    -fx-pref-width: 8px;
+    -fx-pref-height: 8px;
+}
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10px;
+}
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button,
+.scroll-bar:horizontal .increment-button,
+.scroll-bar:horizontal .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-max-width: 0;
+    -fx-max-height: 0;
+}
+.progress-bar{
+
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-pref-height: 30px;
+    -fx-border-width: 3px;
+    -fx-border-color: transparent;
+}
+.progress-bar .bar {
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0.2, 1, 1);
+}
+.progress-bar:indeterminate .bar {
+    -fx-background-color: linear-gradient(to right, #81c784 0%, #4caf50 50%, #81c784 100%);
+    -fx-background-radius: 10px;
+}
+#revenueProgressBar.progress-bar .bar{
+    -fx-background-color: linear-gradient(to right, #c3c7f4, #c8a8e9);
+}
+#costProgressBar.progress-bar .bar{
+    -fx-background-color: linear-gradient(to right, #f4e7f8, #f2dddc);
+}
+#incomeProgressBar.progress-bar .bar{
+    -fx-background-color: linear-gradient(to right, #f6bcba, #e3aadd);
+}
+
+.statistic-text-field.mfx-text-field .floating-text{
+    -fx-background-color: white;
+    -fx-font-size: 20px;
+    -fx-font-family: "Lato";
+    -fx-text-alignment: center;
+
+}
+.statistic-text-field.mfx-text-field .text-field{
+    -fx-background-color: white;
+    -fx-font-size: 20px;
+    -fx-font-family: "Lato";
+    -fx-text-alignment: center;
+
+}
+.parent-drop-shadow{
+    -fx-effect: dropshadow(gaussian, gray, 10, 0.5, 0.5, 0.5);
+}
+.no-border-text-field.mfx-text-field{
+    -fx-border-color: transparent;
+    -fx-border-width: 0px;
+}
+/*.no-border-text-field.mfx-text-field .floating-text{
+    -fx-font-size: 15;
+}*/
+.chart-title{
+    -fx-font-weight: bold;
+}
+.chart-plot-background{
+    -fx-background-color: transparent;
+}
+.chart-legend{
+    -fx-background-color: transparent;
+}
+

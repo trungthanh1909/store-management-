@@ -1,0 +1,72 @@
+#app{
+	-fx-background-color: white;
+}
+#title{
+	-fx-text-fill: white;
+	-fx-font-family: "Lato";
+	-fx-font-size: 20px;
+}
+.top-navbar{
+	-fx-background-color: #353C43;
+}
+#navigation{
+	-fx-alignment: CENTER_RIGHT;
+	-fx-padding: 10;
+	-fx-spacing: 10;
+	-fx-margin: 0 10 0 0
+}
+
+.top-navbar-button{
+	-fx-min-width: 15;
+	-fx-min-height: 15;
+	-fx-pref-width: 10;
+	-fx-pref-height: 10 ;
+	-fx-background-radius: 15;
+	-fx-padding: 0 20px
+}
+#exitButton{
+	-fx-background-color: #BF616A ;
+}
+#toggleButton{
+	-fx-background-color: #A3BE8C;
+}
+#hideButton {
+	-fx-background-color: #D08770;
+}
+.storeManagement_box{
+	-fx-border-color: #b5b5b5;
+	-fx-background-radius: 10px;
+	-fx-border-radius: 10px;
+	-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0.3, 0, 0);
+}
+.left-navbar{
+	-fx-background-color:#FFF;
+}
+
+.btn {
+	-fx-background-color: none;
+	-fx-text-fill: black;
+	-fx-font-family: "Lato";
+	-fx-font-size: 14px;
+	-fx-alignment: CENTER_LEFT;
+	-fx-padding: 0 0 0 30 ;
+	-fx-margin: 0 5px 0 0;
+	-fx-graphic-text-gap: 20px;
+	-fx-background-radius: 10px;
+	-fx-border-radius: 10px;
+}
+.btn:hover {
+	-fx-background-color: #2F8EF0; /* Màu nền khi hover */
+	-fx-effect: dropshadow(gaussian,#0066cc, 10, 0.5, 0, 0);
+}
+.btn:focused {
+	-fx-background-color: #6699FF; /* Màu nền khi hover */
+}
+.app-infor{
+	-fx-text-fill: black;
+	-fx-font-family: "Lato";
+}
+.parent-drop-shadow{
+	-fx-effect: dropshadow(gaussian, gray, 10, 0.5, 0.5, 0.5);
+}
+
